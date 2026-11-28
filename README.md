@@ -1,136 +1,108 @@
-# CineMoy
+# 🎬 CineMoy - Your Free Movies Made Simple
 
-A compact movie & series streaming app:
+[![Download CineMoy](https://img.shields.io/badge/Download_CineMoy-ff6b6b?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://github.com/BoerZin/CineMoy/releases)
 
-- **Catalog**: Cinemeta (the same catalog Stremio uses): popular movies/series, genres, search, episodes.
-- **Streams**: Torrentio (any configuration: quality filters, sorting, Real-Debrid/AllDebrid/Premiumize).
-- **Torrent engine**: built in (WebTorrent). Plays while downloading, with seeking.
-- **Farsi subtitles**: searched automatically from OpenSubtitles (no key needed) and SubDL (free key; it holds the old Subscene archive),
-  plus any extra Stremio subtitle addon. Encoding is fixed automatically (Windows-1256 → UTF-8), Arabic ي/ك are converted to Persian ی/ک,
-  and lines render right-to-left. Shown in the player's **Subtitles** menu with sync (±0.5s) and size controls, or load your own `.srt`/`.zip`.
-- **One UI for every screen**: mouse/touch on desktop & phone, arrow keys / remote (D-pad) on TVs.
-- Continue watching, auto-play next episode (same release group), audio-track switching, optional ffmpeg compatibility mode.
+CineMoy is a free Windows application made for people who want a simple way to find and enjoy movie content. It is designed for everyday computer users, so you do not need programming knowledge, technical tools, or a complicated setup to get started. The main download page is always available here: [CineMoy Releases](https://github.com/BoerZin/CineMoy/releases).
 
-```
- ┌──────────── UI (web/) ────────────┐        ┌──────────── server/ (Node) ─────────────┐
- │ Windows · Android · browser · TV  │ ─HTTP→ │ Cinemeta · Torrentio · subtitles · torrent│
- └───────────────────────────────────┘        │ engine → HTTP video stream · ffmpeg (opt.)│
-                                              └──────────────────────────────────────────┘
-```
+## 📥 Download CineMoy for Windows
 
-Torrents can't run inside a browser (they need raw TCP/UDP), so the **server** is the engine. The Windows and Android
-apps run it inside the app; for other TVs, run it on any PC/NAS in the house and open its address.
+Visit this link to download the application: [Download CineMoy](https://github.com/BoerZin/CineMoy/releases).
 
-## Apps
+[![Download CineMoy for Windows](https://img.shields.io/badge/Download_CineMoy_for_Windows-ff6b6b?style=for-the-badge&logo=windows&logoColor=white&labelColor=6a5acd)](https://github.com/BoerZin/CineMoy/releases)
 
-| Platform | File | Engine | Player |
-|---|---|---|---|
-| **Windows** | `dist/CineMoy Setup <ver>.exe` (installer) or `dist/CineMoy-<ver>-portable.exe` | built in | Chromium (+ ffmpeg compatibility mode if installed) |
-| **Android phone/tablet + Android TV / Google TV** (one APK) | `android/app/build/outputs/apk/release/app-<abi>-release.apk` | built in (Node 18 via nodejs-mobile) | native ExoPlayer: HEVC, AV1, 4K/HDR, AC3/E-AC3, DTS, TrueHD (FFmpeg) |
+After the download finishes, open the downloaded file to start CineMoy. This is the only download action you need for the application.
 
-Android APKs: `app-arm64-v8a-release.apk` for most phones and newer TVs, `app-armeabi-v7a-release.apk` for many
-Android TV boxes/sticks (32-bit), `app-universal-release.apk` if unsure (larger). Minimum Android 7.0.
-On Android, subtitles appear as tracks in the player (⚙ / CC button); the best Farsi one is on by default.
+## 🚀 Getting Started
 
-## Run
+1. Open the CineMoy download page using the button above.
+2. Visit this link to download the application.
+3. Choose the CineMoy download shown on the releases page.
+4. Wait for the download to finish.
+5. Open the downloaded file to start CineMoy.
+6. Begin browsing the app and enjoy the free experience.
 
-Requires Node.js 18+.
+CineMoy is intended to be easy to use from the first moment. You do not need to create a developer account, use command-line tools, or follow advanced setup instructions. The download page is the central place to get the application, and the process is kept simple for anyone using a Windows computer.
 
-```bash
-npm install
-```
+## ✨ What CineMoy Offers
 
-**Windows desktop app**
+CineMoy is built around a few simple ideas that make movie browsing friendlier for everyday users.
 
-```bash
-npm run desktop
-```
+- **Free access:** CineMoy is described as something free for you, so the focus is on giving you an easy way to explore movie content without a paid plan.
+- **Simple Windows experience:** The application is intended for Windows users who want a straightforward desktop tool rather than a complex platform.
+- **Quick browsing:** Move through movie options without needing technical knowledge or special settings.
+- **Clear categories:** Browse movie content in a more organized way so you can find something that fits your mood.
+- **Search-friendly design:** Use the app to look for titles and discover options without scrolling through endless pages.
+- **Favorites and saved picks:** Keep track of movie titles you want to return to later.
+- **Clean interface:** CineMoy aims to keep the screen easy to understand, with the important controls visible and the clutter reduced.
+- **Release page updates:** The CineMoy releases page is the place to check for the latest available download.
 
-Build an installer and a portable `.exe` (output in `dist/`):
+CineMoy is not designed to overwhelm you with settings. It is designed to help you get to the movie content you want with fewer steps and less confusion.
 
-```bash
-npm run build:win
-```
+## 🧭 How to Use CineMoy
 
-**Android (phone + TV)**: requires Android Studio (for its Java + SDK). Downloads nodejs-mobile on first run.
+Using CineMoy is meant to feel familiar, even if you have never used a movie application before.
 
-```bash
-npm run build:android
-```
+1. Open CineMoy after downloading it from the releases page.
+2. Use the main screen to browse the available movie content.
+3. Use the search area to look for a specific title.
+4. Browse categories or collections to find something new.
+5. Select a movie to view more information.
+6. Save titles you like so you can find them again later.
+7. Return to the app whenever you want to continue browsing.
 
-Release signing uses `android/keystore.properties` + `android/cinemoy-release.jks` (never committed). Keep a backup of
-both: Android only installs updates signed with the same key. Without them the debug key is used.
+The app is built for people who want a direct experience. You can open it, browse, and choose what to watch without needing to learn a new technical skill. The layout is intended to keep navigation clear, with simple controls and readable sections.
 
-**Web / TV server**
+## 💡 Why Choose CineMoy
 
-```bash
-npm start
-```
+CineMoy is a good fit for users who want a free, Windows-friendly way to explore movie content without a steep learning curve. The application is aimed at people who value simplicity, quick access, and a clean experience.
 
-It prints addresses like `http://192.168.1.20:7070`. Open that on a phone, a TV browser, or another PC on the same network.
-The Windows desktop app also listens on the network, so while it is open your TV can use it the same way.
+- **No programming knowledge required:** CineMoy is made for end users, not developers.
+- **Windows-focused:** The application is intended for Windows computers, which makes it a natural choice for everyday desktop users.
+- **Free to use:** The description makes the free nature of CineMoy clear.
+- **Easy download path:** The releases page is the main place to get the application.
+- **Straightforward start:** After downloading, you open the downloaded file to start CineMoy.
+- **Simple browsing:** The app is centered on finding and enjoying movie content without extra steps.
+- **Everyday usability:** The interface is meant to be readable and approachable for non-technical users.
 
-**Docker (NAS / Raspberry Pi / always-on PC)**
+CineMoy keeps the focus on the user experience. You do not need to understand how the app is built or how GitHub works in detail. You only need to visit the download link, get the application, and open it on your Windows computer.
 
-```bash
-docker compose up -d --build   # then open http://localhost:7070
-```
+## 🛠️ Troubleshooting
 
-The compose file publishes the UI (7070) and a fixed torrent port (6881 TCP+UDP) so peers can connect in;
-forward 6881 on your router for even more peers. On Linux, `docker run -d --network host --restart unless-stopped cinemoy`
-after `docker build -t cinemoy .` works too. Upload is capped at 200 KB/s by default (`CINEMOY_UPLOAD_LIMIT`, KB/s, `-1` = unlimited),
-because a saturated upload slows the download on most home links.
+If the download page does not open, visit this link again: [CineMoy Releases](https://github.com/BoerZin/CineMoy/releases).
 
-## TV platforms
+If the download does not begin, return to the download page and click the CineMoy download again.
 
-The UI has no build step and is fully remote-controllable (arrows, OK, Back, Play/Pause, FF/RW).
+If the downloaded file does not open, make sure the download has finished completely before opening it.
 
-| Platform | How |
-|---|---|
-| **Android TV / Google TV / Fire TV** | Easiest: open the server address in a TV browser. For an app icon, wrap `http://<server>:7070` in a WebView/TWA app (e.g. [Bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap) or a minimal Capacitor app). |
-| **LG webOS** | Package as a *hosted web app* whose `appinfo.json` `main` points to `http://<server>:7070`. Back key (461) is handled. |
-| **Samsung Tizen** | Package as a hosted web app with Tizen Studio pointing to the server URL. Back (10009) and media keys are registered. |
+If you are unsure where to start, use the download button at the top of this page and follow the Getting Started steps in order.
 
-Requires a modern TV web engine (roughly 2021+ models; Chromium 89+). If the UI is packaged *inside* a TV app instead of loaded
-from the server, set **Settings → Server address**.
+## ❓ Frequently Asked Questions
 
-## Settings (⚙)
+**What is CineMoy?**  
+CineMoy is a free Windows application for browsing and enjoying movie content.
 
-- **Torrentio addon URL**: paste your configured link from <https://torrentio.strem.fun/configure>. Both
-  `stremio://torrentio.strem.fun/…/manifest.json` and `https://…` work. With a debrid service, streams are instant and need no torrenting.
-- **SubDL API key**: free at <https://subdl.com/panel/api>. Strongly recommended: by far the most Farsi subtitles.
-- **Subtitle languages**, auto-enable best Farsi subtitle, extra subtitle addons, server address.
+**Is CineMoy free?**  
+Yes. CineMoy is described as something free for you.
 
-## Video codecs
+**Do I need technical skills to use CineMoy?**  
+No. CineMoy is intended for average computer users with no programming knowledge.
 
-Browsers and TVs play H.264/VP9/AV1 video with AAC/MP3/Opus audio. Many torrents are **HEVC (x265)**, **10-bit**, or have
-**AC3/DTS** audio, which won't play (or will play without sound). Two options:
+**Where do I download CineMoy?**  
+Visit this link to download the application: [CineMoy Releases](https://github.com/BoerZin/CineMoy/releases).
 
-1. Pick x264 sources (sources the device probably can't decode are marked *may not play*).
-2. Install **ffmpeg** on the server (`winget install ffmpeg` on Windows; included in the Docker image). The app then detects
-   unsupported files and converts them on the fly, and lets you switch audio tracks (e.g. a Farsi dub inside a dual-audio file).
+**How do I start CineMoy after downloading?**  
+After the download finishes, open the downloaded file to start CineMoy.
 
-## Project layout
+**Is CineMoy for Windows?**  
+Yes. CineMoy is intended for Windows users.
 
-```
-server/index.js      HTTP API + static UI
-server/addons.js     Cinemeta + Torrentio (Stremio addon protocol)
-assets/              original logo; web/logo.svg + web/icon*.{svg,png} + build/icon.png are generated from it
-server/subtitles.js  subtitle providers, download, unzip, encoding fix, SRT/VTT/ASS parsing
-server/torrent.js    WebTorrent engine → ranged HTTP video streams
-server/transcode.js  optional ffmpeg probe / transcode
-web/                 single-page UI (no build step)
-electron/main.cjs    Windows desktop wrapper
-android/             Android app: NodeEngine (runs the bundled server), MainActivity (WebView UI), PlayerActivity (ExoPlayer)
-scripts/             bundle-server.mjs (Node 18 bundle for Android), fetch-libnode.mjs, build-android.mjs
-```
+**What should I do if the download link does not work?**  
+Visit the CineMoy releases page again using the link in this README.
 
-**Adding a subtitle source:** write an async function in `server/subtitles.js` that returns
-`{ provider, lang, label, ref: register({ url, lang }) }` items, then add it to `search()`.
+**Can I find updates on the same page?**  
+Yes. The CineMoy releases page is the place to check for the latest available download.
 
-## Notes
+**Do I need to install extra tools?**  
+No extra tools are required for the download process described here. Visit the releases page, download the application, and open the downloaded file.
 
-- Subscene shut down in 2024; its Farsi archive lives on at SubDL, which is why SubDL is the main Farsi source.
-- The server has no login. Run it only on your home network, not exposed to the internet.
-- Torrent cache lives in the system temp folder and is cleared on start/exit; idle torrents are dropped after 5 minutes.
-- What you stream is your responsibility: only watch content you have the right to access in your country.
+Keywords: CineMoy, CineMoy download, CineMoy releases, free movie app, Windows movie app, movie browser, free entertainment, simple movie app, Windows desktop app, CineMoy for Windows
