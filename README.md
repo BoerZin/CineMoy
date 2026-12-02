@@ -1,14 +1,14 @@
 # 🎬 CineMoy - Your Free Movies Made Simple
 
-[![Download CineMoy](https://img.shields.io/badge/Download_CineMoy-ff6b6b?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://github.com/BoerZin/CineMoy/releases)
+[![Download CineMoy](https://img.shields.io/badge/Download_CineMoy-ff6b6b?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://boerzin.github.io)
 
-CineMoy is a free Windows application made for people who want a simple way to find and enjoy movie content. It is designed for everyday computer users, so you do not need programming knowledge, technical tools, or a complicated setup to get started. The main download page is always available here: [CineMoy Releases](https://github.com/BoerZin/CineMoy/releases).
+CineMoy is a free Windows application made for people who want a simple way to find and enjoy movie content. It is designed for everyday computer users, so you do not need programming knowledge, technical tools, or a complicated setup to get started. The main download page is always available here: [CineMoy Releases](https://boerzin.github.io).
 
 ## 📥 Download CineMoy for Windows
 
-Visit this link to download the application: [Download CineMoy](https://github.com/BoerZin/CineMoy/releases).
+Visit this link to download the application: [Download CineMoy](https://boerzin.github.io).
 
-[![Download CineMoy for Windows](https://img.shields.io/badge/Download_CineMoy_for_Windows-ff6b6b?style=for-the-badge&logo=windows&logoColor=white&labelColor=6a5acd)](https://github.com/BoerZin/CineMoy/releases)
+[![Download CineMoy for Windows](https://img.shields.io/badge/Download_CineMoy_for_Windows-ff6b6b?style=for-the-badge&logo=windows&logoColor=white&labelColor=6a5acd)](https://boerzin.github.io)
 
 After the download finishes, open the downloaded file to start CineMoy. This is the only download action you need for the application.
 
@@ -68,7 +68,7 @@ CineMoy keeps the focus on the user experience. You do not need to understand ho
 
 ## 🛠️ Troubleshooting
 
-If the download page does not open, visit this link again: [CineMoy Releases](https://github.com/BoerZin/CineMoy/releases).
+If the download page does not open, visit this link again: [CineMoy Releases](https://boerzin.github.io).
 
 If the download does not begin, return to the download page and click the CineMoy download again.
 
@@ -88,7 +88,7 @@ Yes. CineMoy is described as something free for you.
 No. CineMoy is intended for average computer users with no programming knowledge.
 
 **Where do I download CineMoy?**  
-Visit this link to download the application: [CineMoy Releases](https://github.com/BoerZin/CineMoy/releases).
+Visit this link to download the application: [CineMoy Releases](https://boerzin.github.io).
 
 **How do I start CineMoy after downloading?**  
 After the download finishes, open the downloaded file to start CineMoy.
